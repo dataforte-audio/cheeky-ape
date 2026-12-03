@@ -126,7 +126,7 @@ library with sympy. `make brand`, `make presets`, `make screenshot` and
 
 `make test` checks the measured behaviour: the tone-map shape, the 20 dB
 gain range, the LOW/HIGH ranges, the clipper harmonics, AMP vs MIXER,
-exact bypass, silence, 44.1–192 kHz and odd block-size invariance.
+exact bypass, silence, 44.1–192 kHz, random-control stress and odd block-size invariance.
 `make test-ui` drives the real UI under Xvfb/XTest; `make test-modgui`
 renders the modgui in headless Chrome and compares every control with the
 cairo face.
