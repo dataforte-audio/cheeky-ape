@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Noon - default",
+    "values": {
+      "level": 5,
+      "low": 5,
+      "high": 5,
+      "gain": 5,
+      "output": 0
+    },
+    "source": "All four knobs at noon; the measured tone map's reference point."
+  },
+  {
+    "name": "TS Classic (GAIN 12:00, LOW 11:00, HIGH 12:00)",
+    "values": {
+      "level": 6,
+      "low": 4,
+      "high": 5,
+      "gain": 5,
+      "output": 0
+    },
+    "source": "House setting in the Tube Screamer tradition: mid hump, a little less bass."
+  },
+  {
+    "name": "Fat and flubby (LOW 3:00)",
+    "values": {
+      "level": 5,
+      "low": 7.5,
+      "high": 4,
+      "gain": 5,
+      "output": 0
+    },
+    "source": "House setting that shows the 107 Hz gyrator at its wooliest."
+  },
+  {
+    "name": "Bright and tight (LOW 9:00, HIGH 2:00)",
+    "values": {
+      "level": 6,
+      "low": 2,
+      "high": 7,
+      "gain": 4,
+      "output": 0
+    },
+    "source": "House setting for a dark amp or a neck pickup."
+  },
+  {
+    "name": "Mid hump (LOW 10:00, HIGH 10:00)",
+    "values": {
+      "level": 6,
+      "low": 3,
+      "high": 3,
+      "gain": 6,
+      "output": 0
+    },
+    "source": "House setting: both EQ bands pulled back, the TS midrange forward."
+  },
+  {
+    "name": "Clean boost (GAIN 7:00)",
+    "values": {
+      "level": 7.5,
+      "low": 5,
+      "high": 5,
+      "gain": 0,
+      "output": 0
+    },
+    "source": "House setting: minimum gain, level up, for pushing an already-driven amp."
+  },
+  {
+    "name": "Solo boost (GAIN 2:00, LEVEL 2:00)",
+    "values": {
+      "level": 7,
+      "low": 5,
+      "high": 6,
+      "gain": 7,
+      "output": 0
+    },
+    "source": "House setting: more gain and a touch more treble for a lead."
+  },
+  {
+    "name": "Direct to mixer (MIXER OUT)",
+    "values": {
+      "level": 6,
+      "low": 5,
+      "high": 5,
+      "gain": 5,
+      "output": 1
+    },
+    "source": "House setting using the pedal's cab-sim output."
+  },
+  {
+    "name": "Bass guitar (LOW 2:00, HIGH 10:00)",
+    "values": {
+      "level": 5,
+      "low": 7,
+      "high": 3,
+      "gain": 4,
+      "output": 0
+    },
+    "source": "House setting; the active LOW band is what makes the pedal usable on bass."
+  },
+  {
+    "name": "Humbucker tamer (HIGH 9:00)",
+    "values": {
+      "level": 5,
+      "low": 5,
+      "high": 2,
+      "gain": 3,
+      "output": 0
+    },
+    "source": "House setting for hot humbuckers: less gain, treble pulled back."
+  }
+]

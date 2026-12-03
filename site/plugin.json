@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/dataforte-audio/site-spec/v1/plugin.schema.json",
+  "schema_version": 1,
+  "id": "cheekyape",
+  "name": "Cheeky Ape",
+  "tagline": "The Bad Monkey's Tube Screamer bite, with a 107 Hz gyrator bass control and both output jacks",
+  "status": "stable",
+  "categories": ["overdrive"],
+  "tags": ["tube-screamer", "bad-monkey", "gyrator", "eq", "cab-sim", "overdrive"],
+  "features": [
+    "Tube Screamer diode-feedback clipper with the 723 Hz bass cut",
+    "Active HIGH treble cut/boost and a 107 Hz one-transistor gyrator LOW",
+    "Both pedal outputs: full-range AMP and cab-sim MIXER",
+    "B100K LOW/HIGH tapers matched to the measured RhPf tone map",
+    "LV2 with modgui, VST3, CLAP and a standalone JACK app"
+  ],
+  "based_on": {
+    "circuit": "Bad Monkey tube overdrive",
+    "year": 2004,
+    "maker": "DigiTech",
+    "note": "A Tube Screamer-derived clipper with an active 107 Hz gyrator bass control and a treble cut/boost; the second jack adds DigiTech's speaker-cabinet emulation."
+  },
+  "hero": "images/hero.png",
+  "hero_alt": "Cheeky Ape at its default settings",
+  "gallery": [],
+  "demos": [],
+  "presets_file": "presets.json",
+  "attribution": [
+    {
+      "name": "DPF",
+      "license": "GPL-2.0-or-later",
+      "url": "https://github.com/DISTRHO/DPF"
+    },
+    {
+      "name": "Faust",
+      "license": "GPL-2.0-or-later",
+      "url": "https://faust.grame.fr"
+    }
+  ],
+  "links": {}
+}

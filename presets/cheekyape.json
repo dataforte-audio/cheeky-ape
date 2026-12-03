@@ -1,0 +1,71 @@
+{
+  "$comment": "Source of truth for the Cheeky Ape presets. Edit this file and run 'make presets' to regenerate plugins/CheekyApe/Presets.hpp (DPF programs, exported to LV2 presets.ttl/manifest.ttl and to VST3/CLAP). The parameter order below must match the Parameters enum in DistrhoPluginInfo.h (level, low, high, gain, output); program 0 must equal 'defaults'. These are house settings, not artist settings: DigiTech publishes no artist knob positions for the Bad Monkey.",
+  "parameters": ["level", "low", "high", "gain", "output"],
+  "integers": ["output"],
+  "ranges": {
+    "level":  [0.0, 10.0],
+    "low":    [0.0, 10.0],
+    "high":   [0.0, 10.0],
+    "gain":   [0.0, 10.0],
+    "output": [0.0, 1.0]
+  },
+  "defaults": {
+    "level": 5.0,
+    "low": 5.0,
+    "high": 5.0,
+    "gain": 5.0,
+    "output": 0.0
+  },
+  "presets": [
+    {
+      "name": "Noon - default",
+      "values": { "level": 5.0, "low": 5.0, "high": 5.0, "gain": 5.0, "output": 0.0 },
+      "source": "All four knobs at noon; the measured tone map's reference point."
+    },
+    {
+      "name": "TS Classic (GAIN 12:00, LOW 11:00, HIGH 12:00)",
+      "values": { "level": 6.0, "low": 4.0, "high": 5.0, "gain": 5.0, "output": 0.0 },
+      "source": "House setting in the Tube Screamer tradition: mid hump, a little less bass."
+    },
+    {
+      "name": "Fat and flubby (LOW 3:00)",
+      "values": { "level": 5.0, "low": 7.5, "high": 4.0, "gain": 5.0, "output": 0.0 },
+      "source": "House setting that shows the 107 Hz gyrator at its wooliest."
+    },
+    {
+      "name": "Bright and tight (LOW 9:00, HIGH 2:00)",
+      "values": { "level": 6.0, "low": 2.0, "high": 7.0, "gain": 4.0, "output": 0.0 },
+      "source": "House setting for a dark amp or a neck pickup."
+    },
+    {
+      "name": "Mid hump (LOW 10:00, HIGH 10:00)",
+      "values": { "level": 6.0, "low": 3.0, "high": 3.0, "gain": 6.0, "output": 0.0 },
+      "source": "House setting: both EQ bands pulled back, the TS midrange forward."
+    },
+    {
+      "name": "Clean boost (GAIN 7:00)",
+      "values": { "level": 7.5, "low": 5.0, "high": 5.0, "gain": 0.0, "output": 0.0 },
+      "source": "House setting: minimum gain, level up, for pushing an already-driven amp."
+    },
+    {
+      "name": "Solo boost (GAIN 2:00, LEVEL 2:00)",
+      "values": { "level": 7.0, "low": 5.0, "high": 6.0, "gain": 7.0, "output": 0.0 },
+      "source": "House setting: more gain and a touch more treble for a lead."
+    },
+    {
+      "name": "Direct to mixer (MIXER OUT)",
+      "values": { "level": 6.0, "low": 5.0, "high": 5.0, "gain": 5.0, "output": 1.0 },
+      "source": "House setting using the pedal's cab-sim output."
+    },
+    {
+      "name": "Bass guitar (LOW 2:00, HIGH 10:00)",
+      "values": { "level": 5.0, "low": 7.0, "high": 3.0, "gain": 4.0, "output": 0.0 },
+      "source": "House setting; the active LOW band is what makes the pedal usable on bass."
+    },
+    {
+      "name": "Humbucker tamer (HIGH 9:00)",
+      "values": { "level": 5.0, "low": 5.0, "high": 2.0, "gain": 3.0, "output": 0.0 },
+      "source": "House setting for hot humbuckers: less gain, treble pulled back."
+    }
+  ]
+}

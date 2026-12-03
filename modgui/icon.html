@@ -1,0 +1,24 @@
+<div class="mod-pedal ck-pedal">
+    <div mod-role="drag-handle" class="mod-drag-handle"></div>
+    <div class="ck-knob ck-level" mod-role="input-control-port" mod-port-symbol="level" mod-widget="film"></div>
+    <div class="ck-knob ck-low" mod-role="input-control-port" mod-port-symbol="low" mod-widget="film"></div>
+    <div class="ck-knob ck-high" mod-role="input-control-port" mod-port-symbol="high" mod-widget="film"></div>
+    <div class="ck-knob ck-gain" mod-role="input-control-port" mod-port-symbol="gain" mod-widget="film"></div>
+    <div class="ck-switch" mod-role="input-control-port" mod-port-symbol="output" mod-widget="film"></div>
+    <div class="ck-led mod-light" mod-role="bypass-light"></div>
+    <div class="ck-foot mod-footswitch" mod-role="bypass"></div>
+    <div class="mod-pedal-input">
+        {{#effect.ports.audio.input}}
+        <div class="mod-input mod-input-disconnected" title="{{name}}" mod-role="input-audio-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-input-image"></div>
+        </div>
+        {{/effect.ports.audio.input}}
+    </div>
+    <div class="mod-pedal-output">
+        {{#effect.ports.audio.output}}
+        <div class="mod-output mod-output-disconnected" title="{{name}}" mod-role="output-audio-port" mod-port-symbol="{{symbol}}">
+            <div class="mod-pedal-output-image"></div>
+        </div>
+        {{/effect.ports.audio.output}}
+    </div>
+</div>
