@@ -329,6 +329,32 @@ main(int argc, char **argv)
     check(ok, "44.1-192 kHz stay finite");
   }
 
+  /* ---- random-control stress ------------------------------------------ */
+  {
+    defaults();
+    LV2_Handle h = open_plugin(sr);
+    unsigned seed = 12345;
+    int ok = 1;
+    for (int b = 0; b < 400; ++b) {
+      seed = seed * 1103515245u + 12345u;
+      ctrl[LEVEL] = (float)((seed >> 8) % 1001) / 100.0f;
+      seed = seed * 1103515245u + 12345u;
+      ctrl[LOW] = (float)((seed >> 8) % 1001) / 100.0f;
+      seed = seed * 1103515245u + 12345u;
+      ctrl[HIGH] = (float)((seed >> 8) % 1001) / 100.0f;
+      seed = seed * 1103515245u + 12345u;
+      ctrl[GAIN] = (float)((seed >> 8) % 1001) / 100.0f;
+      ctrl[OUTMODE] = (b & 1) ? 1.0f : 0.0f;
+      for (int i = 0; i < 256; ++i, ++g_phase)
+        in[i] = (float)(0.2 * sin(2.0 * M_PI * 220.0 * g_phase / sr));
+      desc->run(h, 256);
+      for (int i = 0; i < 256; ++i)
+        if (!isfinite(out[i])) ok = 0;
+    }
+    close_plugin(h);
+    check(ok, "random control changes stay finite");
+  }
+
   /* ---- odd block sizes are chunking-invariant ------------------------- */
   {
     defaults();
